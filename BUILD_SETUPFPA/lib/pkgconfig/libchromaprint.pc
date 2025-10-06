@@ -1,0 +1,12 @@
+prefix=/home/mahesh/FINGERPRINT/essentia
+exec_prefix=/home/mahesh/FINGERPRINT/essentia
+libdir=/home/mahesh/FINGERPRINT/essentia/lib
+includedir=/home/mahesh/FINGERPRINT/essentia/include
+
+Name: chromaprint
+Description: Audio fingerprint library
+URL: http://acoustid.org/chromaprint
+Version: 1.4.3
+Libs: -L/home/mahesh/FINGERPRINT/essentia/lib -lchromaprint -lfftw3f
+Cflags: -I/home/mahesh/FINGERPRINT/essentia/include
+

@@ -1,0 +1,12 @@
+prefix=/home/tuff-gamer/MAHESH_MUDELA/essentia
+exec_prefix=/home/tuff-gamer/MAHESH_MUDELA/essentia
+libdir=/home/tuff-gamer/MAHESH_MUDELA/essentia/lib
+includedir=/home/tuff-gamer/MAHESH_MUDELA/essentia/include
+
+
+Name: TagLib C Bindings
+Description: Audio meta-data library (C bindings)
+Requires: taglib
+Version: 1.11.1
+Libs: -L/home/tuff-gamer/MAHESH_MUDELA/essentia/lib -ltag_c
+Cflags: -I/home/tuff-gamer/MAHESH_MUDELA/essentia/include/taglib 

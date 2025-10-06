@@ -1,0 +1,131 @@
+[mp3 @ 0xcc0e40] Skipping 0 bytes of junk at 237.
+-------- start processing /home/mahesh/FINGERPRINT/APPLICATION/BUILD_SETUPFPA/MP4_Creative/ultratech-Merged.mp3 --------
+audio buffer size 0
+frame szie 0
+[mp3 @ 0xd1d5c0] Skipping 0 bytes of junk at 237.
+decoding 
+reading from file 
+
+reading from file started
+no of frames are 158
+key in data base  is 0
+reading from file started
+no of frames are 115
+key in data base  is 1
+reading from file started
+no of frames are 314
+key in data base  is 2
+reading from file started
+no of frames are 236
+key in data base  is 3
+reading from file started
+no of frames are 158
+key in data base  is 4
+reading file is finshed 
+reading from file 
+
+no of frames are 158
+key in data base  is 0
+no of frames are 115
+key in data base  is 1
+no of frames are 314
+key in data base  is 2
+no of frames are 236
+key in data base  is 3
+no of frames are 158
+key in data base  is 4
+no of frames are 158
+key in data base  is 0
+no of frames are 115
+key in data base  is 1
+no of frames are 314
+key in data base  is 2
+no of frames are 236
+key in data base  is 3
+no of frames are 158
+key in data base  is 4
+reading file is finshed 
+initilization end 
+
+resteing buffer and processing key index 0
+reseting buffer to make next pass of map 
+getting database ADS key:-> 0 total no of frame   158  frame offset0
+[mp3 @ 0xd217e0] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 1 total no of frame   115  frame offset158
+[mp3 @ 0xcd2240] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 2 total no of frame   314  frame offset273
+[mp3 @ 0xd570c0] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 3 total no of frame   236  frame offset587
+[mp3 @ 0xd570c0] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 4 total no of frame   158  frame offset823
+[mp3 @ 0xd570c0] Skipping 0 bytes of junk at 237.
+decoding 
+ersasing the key from map   1
+processing complete 
+resteing buffer and processing key index 1
+reseting buffer to make next pass of map 
+getting database ADS key:-> 0 total no of frame   158  frame offset0
+[mp3 @ 0xe473c0] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 2 total no of frame   314  frame offset273
+[mp3 @ 0xd55c80] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 3 total no of frame   236  frame offset587
+[mp3 @ 0xe44ee0] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 4 total no of frame   158  frame offset823
+[mp3 @ 0xd55c60] Skipping 0 bytes of junk at 237.
+decoding 
+processing complete 
+resteing buffer and processing key index 2
+reseting buffer to make next pass of map 
+getting database ADS key:-> 0 total no of frame   158  frame offset0
+[mp3 @ 0xe8a3c0] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 2 total no of frame   314  frame offset273
+[mp3 @ 0xd55300] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 3 total no of frame   236  frame offset587
+[mp3 @ 0xd55200] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 4 total no of frame   158  frame offset823
+[mp3 @ 0xe49020] Skipping 0 bytes of junk at 237.
+decoding 
+processing complete 
+resteing buffer and processing key index 3
+reseting buffer to make next pass of map 
+getting database ADS key:-> 0 total no of frame   158  frame offset0
+[mp3 @ 0xe3e320] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 2 total no of frame   314  frame offset273
+[mp3 @ 0xe48ac0] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 3 total no of frame   236  frame offset587
+[mp3 @ 0xdfab40] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 4 total no of frame   158  frame offset823
+[mp3 @ 0xdfab20] Skipping 0 bytes of junk at 237.
+decoding 
+processing complete 
+resteing buffer and processing key index 4
+reseting buffer to make next pass of map 
+getting database ADS key:-> 0 total no of frame   158  frame offset0
+[mp3 @ 0xd550a0] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 2 total no of frame   314  frame offset273
+[mp3 @ 0xdf1120] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 3 total no of frame   236  frame offset587
+[mp3 @ 0xd57ee0] Skipping 0 bytes of junk at 237.
+decoding 
+getting database ADS key:-> 4 total no of frame   158  frame offset823
+[mp3 @ 0xe46220] Skipping 0 bytes of junk at 237.
+decoding 
+processing complete 
+key 1freq  2
+key is 1->  182528ms , 
+succesfully checked 

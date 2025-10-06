@@ -1,0 +1,12 @@
+prefix=/home/mahesh/FINGERPRINT/essentia
+exec_prefix=/home/mahesh/FINGERPRINT/essentia
+libdir=/home/mahesh/FINGERPRINT/essentia/lib
+includedir=/home/mahesh/FINGERPRINT/essentia/include
+
+
+Name: TagLib C Bindings
+Description: Audio meta-data library (C bindings)
+Requires: taglib
+Version: 1.11.1
+Libs: -L/home/mahesh/FINGERPRINT/essentia/lib -ltag_c
+Cflags: -I/home/mahesh/FINGERPRINT/essentia/include/taglib 

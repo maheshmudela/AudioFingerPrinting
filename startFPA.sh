@@ -1,0 +1,38 @@
+#!/bin/bash
+a=1
+filePath=${PWD}
+filename=${filePath}/MP4_Creative
+#p1-1576698032-0417.ts
+filename2=.ts
+filename3=
+#filename3=_finger
+#https://tecadmin.net/get-current-date-and-time-in-bash/ 
+ 
+#variable=AA 
+#i=1 
+ 
+#while [ i -le 30 ]; do 
+#  echo ${variable}_${i} 
+#  let i=i+1 
+#done 
+
+#cat segment1_0_av.ts segment2_0_av.ts segment3_0_av.ts > all.ts
+#ffmpeg -i all.ts -acodec copy -vcodec copy all.mp4
+#echo ${filePath}/9xjalwa/2019-12-19/* 
+#   cat $entry >all.ts
+#   sleep 1
+#done
+
+for entry in "$filename"/*
+do
+	echo "$entry"
+#	currentIndexTime=${entry##*.}
+#	echo "$currentIndexTime"
+#	#1361234760790
+#	date -d@"$currentIndexTime"
+
+	./FPAnalysis_test ${entry} y.yml FPDataBase &>log.txt
+   sleep 1
+done
+
+

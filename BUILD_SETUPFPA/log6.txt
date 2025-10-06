@@ -1,0 +1,3 @@
+-------- start processing /home/mahesh/FINGERPRINT/APPLICATION/BUILD_SETUPFPA/MP4_Creative/dangal1.mp4 --------
+audio buffer size 0
+frame szie 0

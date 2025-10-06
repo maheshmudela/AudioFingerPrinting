@@ -1,0 +1,12 @@
+prefix=/home/tuff-gamer/MAHESH_MUDELA/essentia
+exec_prefix=/home/tuff-gamer/MAHESH_MUDELA/essentia
+libdir=/home/tuff-gamer/MAHESH_MUDELA/essentia/lib
+includedir=/home/tuff-gamer/MAHESH_MUDELA/essentia/include
+
+Name: chromaprint
+Description: Audio fingerprint library
+URL: http://acoustid.org/chromaprint
+Version: 1.4.3
+Libs: -L/home/tuff-gamer/MAHESH_MUDELA/essentia/lib -lchromaprint -lfftw3f
+Cflags: -I/home/tuff-gamer/MAHESH_MUDELA/essentia/include
+

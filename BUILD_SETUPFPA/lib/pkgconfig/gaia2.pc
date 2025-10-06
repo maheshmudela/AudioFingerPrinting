@@ -1,0 +1,11 @@
+prefix=/home/mahesh/FINGERPRINT/essentia
+libdir=${prefix}/lib
+includedir=${prefix}/include
+qtlibdir=['QtCore']
+qtincludes=-I/usr/include/qt4 -I/usr/include/qt4/QtCore
+
+Name: libgaia2
+Description: A library for doing similarity in semimetric spaces
+Version: 2.4.5
+Libs: -L${libdir} -L${qtlibdir} -lgaia2 -lQtCore -lyaml
+Cflags: -I${includedir} ${qtincludes}

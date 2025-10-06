@@ -1,0 +1,44 @@
+
+
+
+               threadReadTS() , this function make use of read ts segment in run time.
+               and process the ts segmen and puts in some queue buffer.
+
+
+
+
+
+             // THe match thread , read the queue buffer and find the match and report the 
+             or puts the report in output queue and 
+
+              // this thread invoke, as many thread as supported by core, each thread , read the queue bufer, and maps
+               the thread id hich maps perfectly, that id is key which is mapped to cuurnet frmae window.
+
+              // if any threads mapps the queue read is incremnetd by that much frame as shown by cuurnet creative map key from , so that 
+
+               and if not macthed then increment read qeueue by signe frame and start all th threads ... 
+
+
+
+              // this paralle process, will make it fast......
+
+
+              // this whole will be repated for video also, 
+
+
+
+              // the same therad will be convertinh aduio to text, image is detcetd for name or for its locations....
+
+
+
+
+
+              // here there is adavanatge, that the currnet chunk has not to be read as whole, in worst case it has to be read, and best case, few frames will cause the detections.
+
+           
+
+
+
+
+
+            // display therad pends on some semaphore and read one end of queue. , read output queue and display results.  

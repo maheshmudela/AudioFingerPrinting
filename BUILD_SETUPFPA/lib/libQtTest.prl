@@ -1,0 +1,6 @@
+QMAKE_PRL_BUILD_DIR = /home/mahesh/FINGERPRINT/essentia/packaging/debian_3rdparty/tmp/qt-everywhere-opensource-src-4.8.6/./src/testlib
+QMAKE_PRO_INPUT = testlib.pro
+QMAKE_PRL_TARGET = libQtTest.a
+QMAKE_PRL_CONFIG = lex yacc warn_on uic resources qt warn_on release incremental link_prl gdb_dwarf_index static def_files_disabled exceptions no_mocdepend release stl qt_no_framework release largefile stl mmx 3dnow sse sse2 sse3 ssse3 sse4_1 sse4_2 avx dylib create_prl link_prl depend_includepath QTDIR_build use_libmysqlclient_r qt_install_headers qt warn_on depend_includepath qmake_cache target_qt hide_symbols create_pc create_libtool explicitlib moc thread staticlib static
+QMAKE_PRL_VERSION = 4.8.6
+QMAKE_PRL_LIBS = -L/home/mahesh/FINGERPRINT/essentia/lib  -lQtCore -L/home/mahesh/FINGERPRINT/essentia/lib -lm -ldl -lrt -lpthread  

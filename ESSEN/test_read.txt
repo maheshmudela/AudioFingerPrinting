@@ -1,0 +1,203 @@
+#include <iterator>
+#include <sstream>
+#include <iostream>
+#include <string>
+#include <map>
+
+#include <iostream>
+#include <fstream>
+#include <string>
+#include <vector>
+ 
+typedef std::vector<int> Vectors1d;
+typedef std::vector<Vectors1d> Vectors2d;
+typedef std::map<int, Vectors2d> MapOf2dVectors;
+
+
+
+#if 1 
+namespace std {
+istream& operator >> (istream& is, pair<int, Vectors2d>& ps)
+{
+   return is >> ps.first;// >> ps.second;
+   
+}
+ostream& operator << (ostream& os, const pair<int, Vectors2d>& ps)
+{
+   cout <<" key---" << ps.first; 
+   return os << ps.first;// << "==>>" << ps.second;
+}
+}
+
+#if 0 
+int main() {
+  std::string file = "one two three four five six seven eight"; 
+  std::istringstream is(file);
+  std::map<std::string, std::string> mps;
+ 
+  std::insert_iterator< std::map<std::string, std::string> > mpsi(mps, mps.begin());
+ 
+  const std::istream_iterator<std::pair<std::string,std::string> > eos; 
+  std::istream_iterator<std::pair<std::string,std::string> > its (is);
+ 
+  std::copy(its, eos, mpsi);
+ 
+  std::copy(mps.begin(), mps.end(), std::ostream_iterator<std::pair<std::string,std::string> >(std::cout, "\n"));
+
+
+
+
+}
+
+#endif
+
+#endif
+
+
+/*
+ * It will iterate through all the lines in file and
+ * put them in given vector
+ */
+bool getFileContent(std::string fileName, std::vector<std::string> & vecOfStrs)
+{
+ 
+	// Open the File
+	std::ifstream in(fileName.c_str());
+
+	std::vector<std::map<int, int>>adjacencies;
+	//std::string line;
+
+ 
+	// Check if object is valid
+	if(!in)
+	{
+		std::cerr << "Cannot open the File : "<<fileName<<std::endl;
+		return false;
+	}
+ 
+	std::string str;
+	// Read the next line from File untill it reaches the end.
+	while (std::getline(in, str))
+	{
+
+
+#if 0
+                //std::string str1 = "one two three four five six seven eight";
+		std::istringstream is(str);
+		std::map<int, Vectors2d> mps;
+
+		std::insert_iterator< std::map<int, Vectors2d> > mpsi(mps, mps.begin());
+
+		const std::istream_iterator<std::pair<int,Vectors2d> > eos; 
+		std::istream_iterator<std::pair<int,Vectors2d> > its (is);
+
+		std::copy(its, eos, mpsi);
+
+		std::copy(mps.begin(), mps.end(), std::ostream_iterator<std::pair<int,Vectors2d> >(std::cout, "\n"));
+
+
+
+#endif
+
+
+#if 1
+		std::map<int,int> temp; // holder for adjacent nodes as we find them
+		std::stringstream ss(str); // stream to ease parsing of nodes from line
+		std::string node;
+		while (ss >> node) // get adjacent node on this line until end of line
+		{
+			std::stringstream ss2(node); //stream to ease taking nodes apart
+			int key;
+			char comma;
+			int weight;
+
+                        ss2>>key;
+
+                        std::cout << "key is " << key <<std::endl;
+ 
+			if (ss2 >> key >> comma >> weight) // take apart node
+			{
+				temp[key] = weight; // put adjacent node in list
+			}
+			else
+			{
+				std::cerr << "File is bogus. Bailing\n";
+				return -1;
+			}
+		}
+
+		adjacencies.push_back(temp); // put node and all adjacencies in list
+
+		try
+		{
+			auto weight_of_15_8 = adjacencies[15-1].at(8);
+			//-1 because origin 0 indexing
+		}
+		catch(std::out_of_range &)
+		{
+			std::cerr << "node 15 is not adjacent to 8\n";
+		}
+
+       #endif
+                std::cout << "size of string" << str.size() << std::endl;
+		// Line contains string of length > 0 then save it in vector
+		if(str.size() > 0)
+			vecOfStrs.push_back(str);
+	}
+	//Close The File
+	in.close();
+	return true;
+}
+ 
+ 
+int main()
+{
+	std::vector<std::string> vecOfStr;
+ 
+	// Get the contents of file in a vector
+	bool result = getFileContent("abcd.txt", vecOfStr);
+ 
+	if(result)
+	{
+		// Print the vector contents
+		//for(std::string & line : vecOfStr)
+		//	std::cout<<line<<std::endl;
+	}
+}
+
+
+#if 0
+
+int parseline() {
+
+while(getline(inputFile, line)) // get a line until no more lines
+        {
+            std::map<int,int> temp; // holder for adjacent nodes as we find them
+            std::stringstream ss(line); // stream to ease parsing of nodes from line
+            std::string node;
+            while (ss >> node) // get adjacent node on this line until end of line
+            {
+                std::stringstream ss2(node); //stream to ease taking nodes apart
+                int key;
+                char comma;
+                int weight;
+                if (ss2 >> key >> comma >> weight) // take apart node
+                {
+                    temp[key] = weight; // put adjacent node in list
+                }
+                else
+                {
+                    std::cerr << "File is bogus. Bailing\n";
+                    return -1;
+                }
+            }
+
+            adjacencies.push_back(temp); // put node and all adjacencies in list
+        }
+
+
+}
+
+
+#endif
+
